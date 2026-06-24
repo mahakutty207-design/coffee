@@ -1,0 +1,85 @@
+body{
+    background-image: url(coffee.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.rec{
+    position: absolute;
+    top: 20%;
+    left:50%;
+    width: 400px;
+    height: 350px;
+    padding: 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgba(255,255,255,0.25);
+}
+input{
+    width: 300px;
+    height: 45px;
+    border: none;
+    border-radius: 20px;
+    background-color: #b67d43;
+    opacity: 100%;
+    margin-left: 45px;
+    margin-top: -20px;
+}
+input[type ="text"]{
+    padding-left: 30px;
+}
+input[type ="password"]{
+    padding-left: 30px;
+}
+input::placeholder{
+    text-align: left;
+    font-size: medium;
+    opacity: 60%;
+    color: #5b2f0a;
+    padding-bottom: 20px;
+
+}
+h1{
+    margin-top: -5px;
+    text-align: center;
+    color: black;
+}
+label{
+    display: block;
+    text-align: left;
+    margin-left: 45px;
+    margin-bottom: 10px;
+    font-size:large;
+}
+.opt p{
+    text-align: right;
+    padding-right: 55px;
+    margin-top: -10px;
+
+}
+
+.log button{
+    width: 300px;
+    height: 45px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 45px;
+    background-color: #5b2f0a;
+    color: white;
+    font-size: x-large;
+    cursor: pointer;
+}    
+.log button:hover{
+    background-color: #4d2707;
+}
+
+.log p{
+    color: black;
+    text-align: center;
+    font-size: medium;
+}
+#reg{
+    color: black;
+    text-align: center;
+    font-size: small;
+    margin-top: -15px;
+}
